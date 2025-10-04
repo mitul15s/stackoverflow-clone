@@ -1,0 +1,21 @@
+import express from "express";
+import {
+  getallusers,
+  Login,
+  Signup,
+  updateprofile,
+  GoogleLogin,
+  LoginWithTempPassword,
+  transferPoints,
+} from "../controller/auth.js";
+
+const router = express.Router();
+import auth from "../middleware/auth.js";
+router.post("/signup", Signup);
+router.post("/login", Login);
+router.post("/google", GoogleLogin);
+router.post("/login-temp", LoginWithTempPassword);
+router.get("/getalluser", getallusers);
+router.patch("/update/:id", auth,updateprofile);
+router.post("/transfer-points", auth, transferPoints);
+export default router;

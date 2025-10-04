@@ -1,0 +1,5 @@
+- [x] Add transfer points API endpoint in auth controller and routes
+- [ ] Update user profile to display points instead of hardcoded badges
+- [ ] Add transfer points dialog in user profile with user search and transfer logic
+- [ ] Remove question upvote points if not required by task (task only mentions answer points)
+- [ ] Test the reward system implementation
